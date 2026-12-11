@@ -24,5 +24,12 @@
   },
   "devDependencies": {
     "@moruteaven/matcha-build": "workspace:*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MoruTeaven/matcha-build-plugin-utools.git"
+  },
+  "bugs": {
+    "url": "https://github.com/MoruTeaven/matcha-build-plugin-utools/issues"
   }
 }
